@@ -1,6 +1,6 @@
 # Model
 
-## Model Database ERD Diagram
+## Model DB ERD Diagram
 
 ***
 
