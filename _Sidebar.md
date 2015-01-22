@@ -5,5 +5,7 @@
  * [Model](https://github.com/ReportEOrg/ReportE/wiki/Model)
    1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Model-DB-ERD)
  * [Report Template](https://github.com/ReportEOrg/ReportE/wiki/Report-Template)
-   1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Report-Template-DB-ERD)
+   1. [Simple Chart DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Simple-Chart-Report-Template-DB-ERD)
+    1. Simple Cross Tab DB ERD Diagram
+    1. Composite Layout DB ERD Diagram
  * [Report Generation](https://github.com/ReportEOrg/ReportE/wiki/Report-Generation)
