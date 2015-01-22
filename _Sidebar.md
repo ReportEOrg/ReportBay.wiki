@@ -2,10 +2,10 @@
 * [Features](https://github.com/ReportEOrg/ReportE/wiki/Features)
  * [Data Source Configuration](https://github.com/ReportEOrg/ReportE/wiki/Data-Source-Configuration)
    1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/DataSource-DB-ERD)
-   1. Class Diagram
+    1. Class Diagram
  * [Model](https://github.com/ReportEOrg/ReportE/wiki/Model)
    1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Model-DB-ERD)
-   1. Class Diagram
+    1. Class Diagram
  * [Report Template](https://github.com/ReportEOrg/ReportE/wiki/Report-Template)
    1. [Simple Chart DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Simple-Chart-Report-Template-DB-ERD)
     1. Simple Cross Tab DB ERD Diagram
