@@ -2,5 +2,5 @@
 * Features
  * [Data Source Configuration](https://github.com/ReportEOrg/ReportE/wiki/Data-Source-Configuration)
  * [Model](https://github.com/ReportEOrg/ReportE/wiki/Model)
- * Report Template
- * Report Generation
+ * [Report Template](https://github.com/ReportEOrg/ReportE/wiki/Report-Template)
+ * [Report Generation](https://github.com/ReportEOrg/ReportE/wiki/Report-Generation)
