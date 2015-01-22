@@ -1,6 +1,6 @@
 # Data Source Configuration
 
-## Database ERD Diagram
+## Data Source Configuration DB ERD Diagram
 
 ***
 
