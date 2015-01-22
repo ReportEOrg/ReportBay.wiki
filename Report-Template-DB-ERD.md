@@ -33,6 +33,15 @@ This table will store the refined query base on report template configuration
 
 Table Name: **pie_chart_template**
 
-This table will store the generalized pie chart type template configuration. Joined with report_template main table using discriminator "**P**"
+This table will store the generalized pie chart type template configuration. Joined with **report_template** main table using discriminator "**P**"
 
- 
+|Field 	| Type 	| Remarks |
+|-------|-------|---------|
+| id | int(11) | PK, FK to **report_template** main table, one to one relationship, joined table on primary key |
+|title | varchar(255) | chart title |
+| legend_ind | tinyint(1) | indicator setting for display / hide pie chart legend |
+| data_label_ind | tinyint(1) | indicator setting for display / hide data label |
+| category_name | varchar(45) | category name ? in used ? |
+| model_category_field | varchar(45) | attribute name in model that keep the category name value |
+| model_data_field | varchar(45) | attribute name in model that keep the category data value |
+| data_type_format | char | data value format type, <br/> "**P**"ercent <br/> "**V**"alue |
