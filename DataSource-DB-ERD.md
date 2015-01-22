@@ -3,6 +3,8 @@
 
 **Note:** All field size subject to changes
 
+***
+
 Table Name: **database_type**
 
 This table will keep a set of supported JDBC driver(s) for report's datasource
@@ -15,6 +17,7 @@ This table will keep a set of supported JDBC driver(s) for report's datasource
 | url_pattern | varchar(45) | jdbc url pattern for populating the binding parameter |
 | driver_name | varchar(45) | jdbc driver class name |
 
+***
 
 Table Name: **datasource**
 
