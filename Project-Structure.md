@@ -1,0 +1,41 @@
+## 1. Project Maven Module Structure
+
+***
+
+The project maven structure is organized in the following way
+
+* reporte <br/>
+ * report-common <br/>
+ * report-web <br/>
+ * report-features <br/>
+   * report-[feature] <br/>
+
+|Maven Module | Packaging | Remarks| 
+|----|----|------|
+| reporte | pom | Root folder |
+| report-common | jar | Common code reference across whole project |
+| report-web | war | Contain the web related, e.g. JSF, etc. |
+| report-features | pom | Parent folder for all features |
+| report-[feature] | jar | feature specific sub module |
+
+## 2. Feature Module Package Structure
+
+***
+
+Each feature specific module is organized in the following main structure
+* org.reporte
+ * [feature]
+   * dao
+     * impl
+      * exception
+    * domain
+    * service
+      * impl
+      * exception
+
+
+| Package | Remarks |
+|------|------------|
+| dao | data access object layer, usually contain sub package "impl" and "exception". |
+| domain | domain object like data transfer object (DTO) or entity object for JPA |
+| service | service layer, usually contain sub package "impl" and "exception". Contain the business logic.| 
