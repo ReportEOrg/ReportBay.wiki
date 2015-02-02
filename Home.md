@@ -2,3 +2,5 @@
 
 
 Welcome to the ReportE wiki!
+
+Please note this is not user manual
