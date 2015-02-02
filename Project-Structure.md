@@ -36,6 +36,6 @@ Each feature specific module is organized in the following main structure
 
 | Package | Remarks |
 |------|------------|
-| dao | data access object layer, usually contain sub package "impl" and "exception". |
+| dao | data access object layer, usually contain sub package "impl" and "exception". No business logic. So dao should not referencing another dao |
 | domain | domain object like data transfer object (DTO) or entity object for JPA |
-| service | service layer, usually contain sub package "impl" and "exception". Contain the business logic.| 
+| service | service layer, usually contain sub package "impl" and "exception". Contain the business logic. care should be taken to avoid cyclic dependency injection when designing the required service| 
