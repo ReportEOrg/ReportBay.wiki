@@ -1,6 +1,6 @@
 This feature will based on the selected report template configuration to generate the report
 
-2 Type of reports generation
+2 Types of reports generation
 
 1. **On Demand Generation**
   * Report will be only generated on demand. 
