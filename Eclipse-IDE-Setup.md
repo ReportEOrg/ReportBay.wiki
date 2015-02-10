@@ -1,3 +1,27 @@
 This section will describe the setup required for eclipse IDE (Luna)
 
 Note: for Eclipse Kepler, need to apply the additional plugin to support Java8.
+
+### Step 1: Clone the remote git repository
+
+Under the Eclipse's Git Repository perspective window, click on the icon with label "Clone a Git Repository and add the clone to this view", specify the remote git repository url as https://github.com/ReportEOrg/ReportE.git
+
+### Step 2: Import the Project into Eclipse
+Take note of the absolute path of the working directory in the Eclipse's Git Repository perspective window.
+
+Select **"File"** --> **"Import" **--> **"Existing Maven Project"**
+
+Paste the absolute path as the "Root Directory" and click "Browse", ensure all maven modules are checked.
+
+Click **"Finish"** to start importing the project as maven project.
+
+Check and resolve any error if found after the import completed. 
+
+### Step 3: Setup WildFly Server in Eclipse
+In the "Servers" perspective window, right click and select **"New"** --> **"Server"**
+
+Click on the **"download additional server adapters"** link as below
+![Download Server Adapter](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/downloadServerAdapter.png)
+
+Eclipse will scan for available adapter(s) for install, select the **"JBossAS Tools"** and click **"Next"**
+![JBoss AS Tools](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/jbossASTools.png)
