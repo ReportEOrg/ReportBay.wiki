@@ -31,7 +31,17 @@ Accept the license
 ![Accept License](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/license.png)
 
 ### Step 4: Configure WildFly Server Instance in Eclipse
-Once step 3 completed. **"WildFly 8.x"** configuration will appear under **"JBoss Community"** folder
-
+Once step 3 completed. **"WildFly 8.x"** configuration will appear under **"JBoss Community"** folder.
+Select and click **"Next"**
 ![Define New Server](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/defineNewServer.png)
 
+In the "Create a New Server Adapter" screen, click "Next", leave the setting as default
+![Create New Server Adapter](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/createNewServerAdapter.png)
+
+Use **"Browse.."** button to specify the WildFly installation home directory
+Ensure Runtime JRE is using java 8 (preferred jdk instead of JRE)
+Click **"Finish"** to complete.
+![JBoss Runtime](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/jbossRuntime.png)
+
+
+Try verify that the server can be startup without error.
