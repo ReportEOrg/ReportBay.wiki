@@ -16,7 +16,7 @@ The project maven structure is organized in the following way
 | report-common | jar | Common code reference across whole project |
 | report-web | war | Contain the web related, e.g. JSF, etc. |
 | report-features | pom | Parent folder for all features |
-| report-[feature] | jar | feature specific sub module |
+| report-[feature] | jar/ejb | feature specific sub module |
 
 ## 2. Feature Module Package Structure
 
