@@ -17,11 +17,21 @@ Click **"Finish"** to start importing the project as maven project.
 
 Check and resolve any error if found after the import completed. 
 
-### Step 3: Setup WildFly Server in Eclipse
+### Step 3: Add WildFly Server Adapter Support to Eclipse
 In the "Servers" perspective window, right click and select **"New"** --> **"Server"**
 
 Click on the **"download additional server adapters"** link as below
 ![Download Server Adapter](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/downloadServerAdapter.png)
 
-Eclipse will scan for available adapter(s) for install, select the **"JBossAS Tools"** and click **"Next"**
+Eclipse will scan for available adapter(s) for install, select the **"JBossAS Tools"** and click **"Next"** 
+
 ![JBoss AS Tools](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/jbossASTools.png)
+
+Accept the license
+![Accept License](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/license.png)
+
+### Step 4: Configure WildFly Server Instance in Eclipse
+Once step 3 completed. **"WildFly 8.x"** configuration will appear under **"JBoss Community"** folder
+
+![Define New Server](https://github.com/ReportEOrg/ReportE/wiki/image/eclipse/defineNewServer.png)
+
