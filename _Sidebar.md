@@ -1,6 +1,7 @@
 * [Home](https://github.com/ReportEOrg/ReportE/wiki)
 * [Project Structure](https://github.com/ReportEOrg/ReportE/wiki/Project-Structure)
 * [Development Environment Setup](https://github.com/ReportEOrg/ReportE/wiki/Development-Environment-Setup)
+ * [WildFly MySQL Driver Setup](https://github.com/ReportEOrg/ReportE/wiki/WildFly-Setup)
  * [Eclipse IDE Setup](https://github.com/ReportEOrg/ReportE/wiki/Eclipse-IDE-Setup)
 * [Features](https://github.com/ReportEOrg/ReportE/wiki/Features)
  * [Data Source Configuration](https://github.com/ReportEOrg/ReportE/wiki/Data-Source-Configuration)
