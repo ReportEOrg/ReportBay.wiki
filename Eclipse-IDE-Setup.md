@@ -1,6 +1,9 @@
-This section will describe the setup required for eclipse IDE (Luna)
+This section will describe the setup required for eclipse IDE (Luna SR1)
 
-Note: for Eclipse Kepler, need to apply the additional plugin to support Java8.
+Note: 
+* for Eclipse Kepler, need to apply the additional plugin to support Java8.
+
+* for Eclipse Luna SR2, need to install via install new software (using location : http://download.jboss.org/jbosstools/updates/webtools/luna/), select "JBossAS Tools" component to install
 
 ### Step 1: Clone the remote git repository
 
