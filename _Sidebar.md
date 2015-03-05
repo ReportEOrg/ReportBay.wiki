@@ -16,4 +16,8 @@
     1. Composite Layout DB ERD Diagram
  * [Report Generation](https://github.com/ReportEOrg/ReportE/wiki/Report-Generation)
  * [REST API](https://github.com/ReportEOrg/ReportE/wiki/REST-API)
+   * [Data Source API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Datasource)
+   * Model API
+   * Report Connector API
+   * Report Generation API
 * [Planned Road Map](https://github.com/ReportEOrg/ReportE/wiki/Planned-Road-Map)
