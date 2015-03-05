@@ -1,5 +1,3 @@
-## Model REST API
-
 TODO: implements security
 
 ### 1. Retrieve All Models
