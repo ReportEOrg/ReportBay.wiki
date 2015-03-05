@@ -28,7 +28,8 @@ This table will keep the final query for model
 | Field | Type | Remarks |
 |-------|------|---------|
 | id | int(11) | PK, FK, one to one relationship to **model** table |
-| value | text | the full query string |
+| value | text | the actual full query string |
+| join_query | text | the joined query string provided by user |
 
 ***
 
