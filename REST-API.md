@@ -1,0 +1,1 @@
+The REST API features will facilitate the support of external party to utilize the reportE core services
