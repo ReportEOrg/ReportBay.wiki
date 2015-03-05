@@ -10,7 +10,7 @@
  * [Model](https://github.com/ReportEOrg/ReportE/wiki/Model)
    1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Model-DB-ERD)
     1. Class Diagram
- * [Report Template](https://github.com/ReportEOrg/ReportE/wiki/Report-Template)
+ * [Report Connector](https://github.com/ReportEOrg/ReportE/wiki/Report-Template)
    1. [Simple Chart DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Simple-Chart-Report-Template-DB-ERD)
     1. Simple Cross Tab DB ERD Diagram
     1. Composite Layout DB ERD Diagram
@@ -18,6 +18,6 @@
  * [REST API](https://github.com/ReportEOrg/ReportE/wiki/REST-API)
    * [Data Source API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Datasource)
     * [Model API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Model)
-   * Report Connector API
-   * Report Generation API
+    * Report Connector API
+    * Report Generation API
 * [Planned Road Map](https://github.com/ReportEOrg/ReportE/wiki/Planned-Road-Map)
