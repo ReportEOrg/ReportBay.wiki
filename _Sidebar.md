@@ -19,5 +19,5 @@
    * [Data Source API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Datasource)
     * [Model API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Model)
     * [Report Connector API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Report-Connector)
-    * Report Generation API
+    * [Report Generation API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Report-Generation)
 * [Planned Road Map](https://github.com/ReportEOrg/ReportE/wiki/Planned-Road-Map)
