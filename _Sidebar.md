@@ -10,7 +10,7 @@
  * [Model](https://github.com/ReportEOrg/ReportE/wiki/Model)
    1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Model-DB-ERD)
     1. Class Diagram
- * [Report Connector](https://github.com/ReportEOrg/ReportE/wiki/Report-Template)
+ * [Report Connector](https://github.com/ReportEOrg/ReportE/wiki/Report-Connector-%28a.k.a.-Template%29)
    1. [Simple Chart DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Simple-Chart-Report-Template-DB-ERD)
     1. Simple Cross Tab DB ERD Diagram
     1. Composite Layout DB ERD Diagram
