@@ -84,3 +84,44 @@ TODO: implements security
 <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 </table>
+
+### 6. Derive Model Attribute(s)
+
+Derive the model's attribute based on select table ("Simple table") or provided query ("Join Query")
+
+<table>
+<tr>
+<td><strong>Method</strong></td><td> PUT </td>
+</tr>
+<tr>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/deriveModelAttributes</td>
+</tr>
+<tr>
+<td><strong>Content-type</strong></td><td>application/json</td>
+</tr>
+<tr>
+<td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+</table>
+
+### 7. Generate Preview Result for Model
+
+Generate the preview result based on model attribute(s). Default max. 20 result(s) returned (can be override with optional query param "maxRow")
+
+<table>
+<tr>
+<td><strong>Method</strong></td><td> POST </td>
+</tr>
+<tr>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/generatePreview</td>
+</tr>
+<tr>
+<td><strong>Optional Query Param</strong></td><td>maxRow</td>
+</tr>
+<tr>
+<td><strong>Content-type</strong></td><td>application/json</td>
+</tr>
+<tr>
+<td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+</table>
