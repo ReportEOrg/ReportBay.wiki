@@ -7,7 +7,7 @@ TODO: implements SecurityTODO: implements security
 <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportConnectors </td>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
 </tr>
 <tr>
 <td><strong>Content-type</strong></td><td> - </td>
@@ -24,7 +24,7 @@ TODO: implements SecurityTODO: implements security
 <td><strong>Method</strong></td><td> POST</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportConnectors </td>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
 </tr>
 <tr>
 <td><strong>Content-type</strong></td><td> application/json </td>
@@ -41,7 +41,7 @@ TODO: implements SecurityTODO: implements security
 <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportConnectors </td>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
 </tr>
 <tr>
 <td><strong>Content-type</strong></td><td> application/json </td>
@@ -58,7 +58,7 @@ TODO: implements SecurityTODO: implements security
 <td><strong>Method</strong></td><td> GET</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportConnectors/{reportConnectorId} </td>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors/{reportConnectorId} </td>
 </tr>
 <tr>
 <td><strong>Content-type</strong></td><td> - </td>
@@ -75,7 +75,7 @@ TODO: implements SecurityTODO: implements security
 <td><strong>Method</strong></td><td> DELETE</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportConnectors/{reportConnectorId} </td>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors/{reportConnectorId} </td>
 </tr>
 <tr>
 <td><strong>Content-type</strong></td><td> - </td>
