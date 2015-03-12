@@ -91,3 +91,20 @@ e.g.
 <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 </table>
+
+### 6. Get Name of Table(s) for a Given Data Source
+
+<table>
+<tr>
+<td><strong>Method</strong></td><td> GET </td>
+</tr>
+<tr>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId}/tables </td>
+</tr>
+<tr>
+<td><strong>Content-type</strong></td><td> - </td>
+</tr>
+<tr>
+<td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+</table>
