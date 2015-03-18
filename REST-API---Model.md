@@ -125,3 +125,25 @@ Generate the preview result based on model attribute(s). Default max. 20 result(
 <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 </table>
+
+### 8. Retrieve Unique Value for Given Model's Field
+
+Retrieve the unique value for model's given attribute field specified by query param "dataField"
+
+<table>
+<tr>
+<td><strong>Method</strong></td><td> GET </td>
+</tr>
+<tr>
+<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId}/uniqueDataField</td>
+</tr>
+<tr>
+<td><strong>Query Param</strong></td><td>dataField</td>
+</tr>
+<tr>
+<td><strong>Content-type</strong></td><td>-</td>
+</tr>
+<tr>
+<td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+</table>
