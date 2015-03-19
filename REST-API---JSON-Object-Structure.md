@@ -1,6 +1,6 @@
 ## 1. DataSources
 
-An envelope for holding multiple Datasource JSON object(s)
+An envelope for holding multiple **Datasource** JSON object(s)
 
 <table>
 <tr>
@@ -12,7 +12,7 @@ An envelope for holding multiple Datasource JSON object(s)
 <tr>
     <td>1</td>
     <td><strong>datasources</strong></td>
-    <td>List of DataSource JSON object</td>
+    <td>List of <strong>DataSource</strong> JSON object</td>
     <td></td>
 </tr>
 </table>
@@ -49,7 +49,7 @@ Data source configuration details
 <tr>
     <td>4</td>
     <td><strong>type</strong></td>
-    <td>DataSourceType JSON object</td>
+    <td><strong>DataSourceType</strong> JSON object</td>
     <td>Datasource type </td>
 </tr>
 <tr>
@@ -111,7 +111,7 @@ Database type and driver details
     <td>3</td>
     <td><strong>family</strong></td>
     <td>String</td>
-    <td>possible values: MsSQL, MySQL, Oracle</td>
+    <td>possible values: <strong>MsSQL, MySQL, Oracle</strong></td>
 </tr>
 <tr>
     <td>4</td>
@@ -124,5 +124,125 @@ Database type and driver details
     <td><strong>driverName</strong></td>
     <td>String</td>
     <td>Pre defined JDBC Driver class name</td>
+</tr>
+</table>
+
+## 5. Tables
+
+An envelope for holding multiple **Table** JSON object(s)
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>tables</strong></td>
+    <td>List of <strong>Table</strong> JSON object(s)</td>
+    <td>the <strong>Table</strong> JSON object(s) returned is excluding attributes</td>
+</tr>
+</table>
+
+## 6. Table
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Table name</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>fieldList</strong></td>
+    <td>List of <strong>ColumnMetaData<strong> JSON object(s)</td>
+    <td>RESERVED. Not in used</td>
+</tr>
+</table>
+
+## 7. Models
+
+An envelope for holding multiple **Model** JSON object(s)
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>models</strong></td>
+    <td>List of <strong>Model</strong> JSON object(s)</td>
+    <td></td>
+</tr>
+</table>
+
+## 8. Model
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for model</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Model name</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>description</strong></td>
+    <td>String</td>
+    <td>Model's long description</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>datasource</strong></td>
+    <td><strong>DataSource</strong> JSON object </td>
+    <td>DataSource used by model</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>attributeBindings</strong></td>
+    <td>List of <strong>AttributeBindings</strong> JSON object </td>
+    <td></td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>query</strong></td>
+    <td><strong>ModelQuery</strong> JSON object </td>
+    <td></td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>table</strong></td>
+    <td>String</td>
+    <td>table name. OPTIONAL. Only required for "Single Table" approach Model</td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>approach</strong></td>
+    <td>String</td>
+    <td>model approach. Valid values : <strong>SINGLE_TABLE, JOIN_QUERY</strong></td>
 </tr>
 </table>
