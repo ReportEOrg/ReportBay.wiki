@@ -29,4 +29,6 @@
       1. [Models](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#6-models)
       1. [Model](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model)
       1. [AttributeBindings](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#8-attributebindings)
+      1. [ModelQuery](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#9-model-query)
+      1. [ModelResult](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result)
 * [Planned Road Map](https://github.com/ReportEOrg/ReportE/wiki/Planned-Road-Map)
