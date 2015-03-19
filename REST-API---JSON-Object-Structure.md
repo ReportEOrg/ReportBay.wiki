@@ -246,3 +246,46 @@ An envelope for holding multiple **Model** JSON object(s)
     <td>model approach. Valid values : <strong>SINGLE_TABLE, JOIN_QUERY</strong></td>
 </tr>
 </table>
+
+## 9. AttributeBindings
+
+Attribute bindings between model's logic attribute vs table actual field
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for attribute binding</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>referencedColumn</strong></td>
+    <td>String</td>
+    <td>Database's referenced column name</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>alias</strong></td>
+    <td>String</td>
+    <td>Alias name of the model's logical attribute</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>typeName</strong></td>
+    <td>String </td>
+    <td>Java SQL field type</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>order</strong></td>
+    <td>Integer </td>
+    <td>The display order of attributes</td>
+</tr>
+</table>
