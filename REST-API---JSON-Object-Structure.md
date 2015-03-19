@@ -355,3 +355,59 @@ Envelope for holding model related result
     <td>List of Map, each Map represent 1 matched record row. Map's key is the column name, Map's value is the column value. For model preview result ONLY</td>
 </tr>
 </table>
+
+## 11. ReportConnectors
+
+Envelope for holding **ReportConnector** JSON object(s)
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>connectors</strong></td>
+    <td>List of <strong>ReportConnector</strong> JSON object(s)</td>
+    <td></td>
+</tr>
+</table>
+
+## 11. ReportConnector
+
+Flatten container to support various type of report connector(a.k.a. template)
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for report connector</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Report connector's name</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>reportDisplayName</strong></td>
+    <td>String</td>
+    <td>Generated report name</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>model</strong></td>
+    <td><strong>Model</strong> JSON object</td>
+    <td>Model used by report connector</td>
+</tr>
+</table>
