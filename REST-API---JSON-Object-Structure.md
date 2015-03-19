@@ -19,6 +19,8 @@ An envelope for holding multiple Datasource JSON object(s)
 
 ## 2. DataSource
 
+Data source configuration details
+
 <table>
 <tr>
     <th>#</th>
@@ -36,7 +38,7 @@ An envelope for holding multiple Datasource JSON object(s)
     <td>2</td>
     <td><strong>name</strong></td>
     <td>String</td>
-    <td>Datasource Name</td>
+    <td>Datasource name</td>
 </tr>
 <tr>
     <td>3</td>
@@ -79,5 +81,48 @@ An envelope for holding multiple Datasource JSON object(s)
     <td><strong>schema</strong></td>
     <td>String</td>
     <td>Schema name in JDBC url specification</td>
+</tr>
+</table>
+
+## 3. DatabaseType
+
+Database type and driver details
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for database type</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Database type name</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>family</strong></td>
+    <td>String</td>
+    <td>possible values: MsSQL, MySQL, Oracle</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>urlPattern</strong></td>
+    <td>String</td>
+    <td>Predefined url pattern for given JDBC driver </td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>driverName</strong></td>
+    <td>String</td>
+    <td>Pre defined JDBC Driver class name</td>
 </tr>
 </table>
