@@ -49,8 +49,8 @@ Data source configuration details
 <tr>
     <td>4</td>
     <td><strong>type</strong></td>
-    <td><strong>DataSourceType</strong> JSON object</td>
-    <td>Datasource type </td>
+    <td><strong>DataBaseType</strong> JSON object</td>
+    <td>DataBase type </td>
 </tr>
 <tr>
     <td>5</td>
@@ -127,7 +127,7 @@ Database type and driver details
 </tr>
 </table>
 
-## 5. Tables
+## 4. Tables
 
 An envelope for holding multiple **Table** JSON object(s)
 
@@ -146,7 +146,7 @@ An envelope for holding multiple **Table** JSON object(s)
 </tr>
 </table>
 
-## 6. Table
+## 5. Table
 
 <table>
 <tr>
@@ -169,7 +169,7 @@ An envelope for holding multiple **Table** JSON object(s)
 </tr>
 </table>
 
-## 7. Models
+## 6. Models
 
 An envelope for holding multiple **Model** JSON object(s)
 
@@ -188,7 +188,7 @@ An envelope for holding multiple **Model** JSON object(s)
 </tr>
 </table>
 
-## 8. Model
+## 7. Model
 
 <table>
 <tr>
@@ -247,7 +247,7 @@ An envelope for holding multiple **Model** JSON object(s)
 </tr>
 </table>
 
-## 9. AttributeBindings
+## 8. AttributeBindings
 
 Attribute bindings between model's logic attribute vs table actual field
 
