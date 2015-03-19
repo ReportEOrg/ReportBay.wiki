@@ -318,3 +318,40 @@ Attribute bindings between model's logic attribute vs table actual field
     <td>Join query string entered by user</td>
 </tr>
 </table>
+
+## 10. Model Result
+
+Envelope for holding model related result
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>matchRecordCount</strong></td>
+    <td>Integer</td>
+    <td>No. of matched record(s). For model preview result ONLY</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>columnNameList</strong></td>
+    <td>List of String</td>
+    <td>List of column name. For model preview result ONLY</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>columnValueList</strong></td>
+    <td>List of String</td>
+    <td>List of column value. For return unique value of given model attribute usage ONLY</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>resultRowList</strong></td>
+    <td>List of Map</td>
+    <td>List of Map, each Map represent 1 matched record row. Map's key is the column name, Map's value is the column value. For model preview result ONLY</td>
+</tr>
+</table>
