@@ -21,4 +21,6 @@
     * [Report Connector API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Report-Connector)
     * [Report Generation API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Report-Generation)
     * [JSON Structures](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure)
+      1. [DataSources](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#1-datasources)
+      1. [DataSource](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource)
 * [Planned Road Map](https://github.com/ReportEOrg/ReportE/wiki/Planned-Road-Map)
