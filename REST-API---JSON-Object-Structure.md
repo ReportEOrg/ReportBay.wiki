@@ -289,3 +289,32 @@ Attribute bindings between model's logic attribute vs table actual field
     <td>The display order of attributes</td>
 </tr>
 </table>
+
+## 9. Model Query
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for model query</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>value</strong></td>
+    <td>String</td>
+    <td>The derived query String</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>joinQuery</strong></td>
+    <td>String</td>
+    <td>Join query string entered by user</td>
+</tr>
+</table>
