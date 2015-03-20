@@ -536,3 +536,63 @@ Flatten container to support various type of report connector(a.k.a. template)
     <td>Alias name of model attribute correspond to template series display name</td>
 </tr>
 </table>
+
+## 14. Report
+
+Envelope for holding various report details
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>type</strong></td>
+    <td>String</td>
+    <td>Report type. Valid values : <strong>AREA, BAR, COLUMN, LINE, PIE </strong></td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>cartesianChartReport</strong></td>
+    <td><strong>CartesianChartReport</strong> JSON object</td>
+    <td>Only valid for type <strong>AREA, BAR, COLUMN, LINE</strong></td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>pieChartReport</strong></td>
+    <td><strong>PieChartReport</strong> JSON object</td>
+    <td>Only valid for type <strong>PIE</strong></td>
+</tr>
+</table>
+
+## 15. CartesianChartReport
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>reportName</strong></td>
+    <td>String</td>
+    <td>Name of report</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>reportType</strong></td>
+    <td>String</td>
+    <td></td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>pieChartReport</strong></td>
+    <td><strong>PieChartReport</strong> JSON object</td>
+    <td>Only valid for type <strong>PIE</strong></td>
+</tr>
+</table>
