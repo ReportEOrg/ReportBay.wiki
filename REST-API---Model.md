@@ -164,7 +164,7 @@ Generate the preview result based on model attribute(s). Default max. 20 result(
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result"><strong>ModelResutl</strong></a> JSON type object </td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result"><strong>ModelResult</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -192,6 +192,6 @@ Retrieve the unique value for model's given attribute field specified by query p
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result"><strong>ModelResutl</strong></a> JSON type object </td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result"><strong>ModelResult</strong></a> JSON type object </td>
 </tr>
 </table>
