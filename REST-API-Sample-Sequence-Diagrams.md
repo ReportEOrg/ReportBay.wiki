@@ -1,0 +1,1 @@
+Below are the sequence diagrams for sample REST API usage
