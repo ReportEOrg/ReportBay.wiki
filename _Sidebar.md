@@ -15,6 +15,7 @@
     1. Simple Cross Tab DB ERD Diagram
     1. Composite Layout DB ERD Diagram
  * [Report Generation](https://github.com/ReportEOrg/ReportE/wiki/Report-Generation)
+ * [Sample Sequence Diagrams](https://github.com/ReportEOrg/ReportE/wiki/REST-API-Sample-Sequence-Diagrams)
  * [REST API](https://github.com/ReportEOrg/ReportE/wiki/REST-API)
    * [Data Source API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Datasource)
     * [Model API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Model)
