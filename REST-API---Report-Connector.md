@@ -19,7 +19,7 @@ TODO: implements SecurityTODO: implements security
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#11-reportconnectors"><strong>ReportConnectors</strong></a></td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#11-reportconnectors"><strong>ReportConnectors</strong></a> JSON object</td>
 </tr>
 </table>
 
@@ -36,13 +36,13 @@ TODO: implements SecurityTODO: implements security
     <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a> JSON object </td>
 </tr>
 <tr>
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a> JSON object</td>
 </tr>
 </table>
 
@@ -59,13 +59,13 @@ TODO: implements SecurityTODO: implements security
     <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a> JSON object</td>
 </tr>
 <tr>
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a> JSON object</td>
 </tr>
 </table>
 
@@ -88,7 +88,7 @@ TODO: implements SecurityTODO: implements security
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a> JSON object </td>
 </tr>
 </table>
 
