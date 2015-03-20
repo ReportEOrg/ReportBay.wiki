@@ -375,7 +375,7 @@ Envelope for holding **ReportConnector** JSON object(s)
 </tr>
 </table>
 
-## 11. ReportConnector
+## 12. ReportConnector
 
 Flatten container to support various type of report connector(a.k.a. template)
 
@@ -505,5 +505,34 @@ Flatten container to support various type of report connector(a.k.a. template)
     <td><strong>dataTypeFormat</strong></td>
     <td>String</td>
     <td>Pie chart data format. Valid value : <strong>VALUE, PERCENT</strong>. Only applicable for pie chart type report connector. </strong></td>
+</tr>
+</table>
+
+## 13. TemplateSeries
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for template series</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Template series display name</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>modelSeriesValue</strong></td>
+    <td>String</td>
+    <td>Alias name of model attribute correspond to template series display name</td>
 </tr>
 </table>
