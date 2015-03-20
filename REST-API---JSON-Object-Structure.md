@@ -638,3 +638,82 @@ Envelope for holding various report details
     <td></td>
 </tr>
 </table>
+
+## 16. ChartSeries
+
+Cartesian chart's series
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>seriesName</strong></td>
+    <td>String</td>
+    <td>Name of chart series</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>seriesData</strong></td>
+    <td>Map</td>
+    <td>contain the result of the series, where map's key is the series data label and value is the series data value</td>
+</tr>
+</table>
+
+## 17. PieChartReport
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>reportName</strong></td>
+    <td>String</td>
+    <td>Name of report</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>reportType</strong></td>
+    <td>String</td>
+    <td>Report classification type. Valid value: <strong> SIMPLE</strong> for chart type report, <strong>CUSTOM</strong> for composite type report</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>title</strong></td>
+    <td>String</td>
+    <td>Report title</strong></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>showLegend</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's legend</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>showDataLabel</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide data label</td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>dataTypeFormat</strong></td>
+    <td>String</td>
+    <td>Data format type. Valid values: <strong>VALUE, PERCENT</strong></td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>categoryData</strong></td>
+    <td>List of Map</td>
+    <td>Each map represent a category, where the map key is label and value is number</td>
+</tr>
+</table>
+
