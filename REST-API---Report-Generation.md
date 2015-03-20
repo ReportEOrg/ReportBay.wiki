@@ -4,16 +4,22 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/{reportConnectorId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/{reportConnectorId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#14-report"><strong>Report</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -21,15 +27,21 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/generateReportPreview </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/generateReportPreview </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a> JSON type object</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#14-report"><strong>Report</strong></a> JSON type object</td>
 </tr>
 </table>
