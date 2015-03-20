@@ -587,12 +587,54 @@ Envelope for holding various report details
     <td>2</td>
     <td><strong>reportType</strong></td>
     <td>String</td>
-    <td></td>
+    <td>Report classification type. Valid value: <strong> SIMPLE</strong> for chart type report, <strong>CUSTOM</strong> for composite type report</td>
 </tr>
 <tr>
     <td>3</td>
-    <td><strong>pieChartReport</strong></td>
-    <td><strong>PieChartReport</strong> JSON object</td>
-    <td>Only valid for type <strong>PIE</strong></td>
+    <td><strong>title</strong></td>
+    <td>String</td>
+    <td>Report title</strong></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>showLegend</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's legend</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>xAxisTitle</strong></td>
+    <td>String</td>
+    <td>Chart's X-Axis title</td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>yAxisTitle</strong></td>
+    <td>String</td>
+    <td>Chart's Y-Axis title</td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>showXAxis</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide X-Axis title</td>
+</tr>
+<tr>
+    <td>8</td>
+    <td><strong>showYAxis</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide Y-Axis title</td>
+</tr>
+<tr>
+    <td>9</td>
+    <td><strong>showDataLabel</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide data label</td>
+</tr>
+<tr>
+    <td>10</td>
+    <td><strong>chartDataSeries</strong></td>
+    <td>List of <strong>ChartSeries</strong> JSON object(s)</td>
+    <td></td>
 </tr>
 </table>
