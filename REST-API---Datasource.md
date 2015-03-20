@@ -4,16 +4,22 @@ TODO: implements security on REST API
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</td><td>-</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#1-datasources"><strong>DataSources</strong></a> JSON type object</td>
 </tr>
 </table>
 e.g. 
@@ -27,16 +33,22 @@ e.g.
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> POST</td>
+    <td><strong>Method</strong></td><td> POST</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -44,16 +56,22 @@ e.g.
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> PUT </td>
+    <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -61,16 +79,22 @@ e.g.
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET</td>
+    <td><strong>Method</strong></td><td> GET</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -79,16 +103,22 @@ e.g.
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> DELETE</td>
+    <td><strong>Method</strong></td><td> DELETE</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</td><td> - </td>
 </tr>
 </table>
 
@@ -96,15 +126,21 @@ e.g.
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId}/tables </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/datasources/{datasourceId}/tables </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#4-tables"><strong>Tables</strong></a> JSON type object</td>
 </tr>
 </table>
