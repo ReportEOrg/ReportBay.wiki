@@ -4,16 +4,22 @@ TODO: implements SecurityTODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td> 
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#11-reportconnectors"><strong>ReportConnectors</strong></a></td>
 </tr>
 </table>
 
@@ -21,16 +27,22 @@ TODO: implements SecurityTODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> POST</td>
+    <td><strong>Method</strong></td><td> POST</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
 </tr>
 </table>
 
@@ -38,16 +50,22 @@ TODO: implements SecurityTODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> PUT </td>
+    <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
 </tr>
 </table>
 
@@ -55,16 +73,22 @@ TODO: implements SecurityTODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET</td>
+    <td><strong>Method</strong></td><td> GET</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors/{reportConnectorId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors/{reportConnectorId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#12-reportconnector"><strong>ReportConnector</strong></a></td>
 </tr>
 </table>
 
@@ -72,15 +96,21 @@ TODO: implements SecurityTODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> DELETE</td>
+    <td><strong>Method</strong></td><td> DELETE</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors/{reportConnectorId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportconnectors/{reportConnectorId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> - </td>
 </tr>
 </table>
