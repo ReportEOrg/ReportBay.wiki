@@ -240,7 +240,7 @@ An envelope for holding multiple **Model** JSON object(s)
     <td>table name. OPTIONAL. Only required for "Single Table" approach Model</td>
 </tr>
 <tr>
-    <td>7</td>
+    <td>8</td>
     <td><strong>approach</strong></td>
     <td>String</td>
     <td>model approach. Valid values : <strong>SINGLE_TABLE, JOIN_QUERY</strong></td>
@@ -349,7 +349,7 @@ Envelope for holding model related result
     <td>List of column value. For return unique value of given model attribute usage ONLY</td>
 </tr>
 <tr>
-    <td>3</td>
+    <td>4</td>
     <td><strong>resultRowList</strong></td>
     <td>List of Map</td>
     <td>List of Map, each Map represent 1 matched record row. Map's key is the column name, Map's value is the column value. For model preview result ONLY</td>
@@ -409,5 +409,101 @@ Flatten container to support various type of report connector(a.k.a. template)
     <td><strong>model</strong></td>
     <td><strong>Model</strong> JSON object</td>
     <td>Model used by report connector</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>chartType</strong></td>
+    <td>String</td>
+    <td>only applicable for chart type report connector. Valid values: <strong>AREA, BAR, COLUMN, LINE, PIE</strong></td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>chartTitle</strong></td>
+    <td>String</td>
+    <td>Chart title. Only applicable for chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>showLegend</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's legend. Only applicable for chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>8</td>
+    <td><strong>showDataLabel</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's data label. Only applicable for chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>9</td>
+    <td><strong>xAxisTitle</strong></td>
+    <td>String</td>
+    <td>X-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>10</td>
+    <td><strong>yAxisTitle</strong></td>
+    <td>String</td>
+    <td>Y-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>11</td>
+    <td><strong>showXAxis</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's X-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>12</td>
+    <td><strong>showYAxis</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's Y-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+</tr>
+<tr>
+    <td>13</td>
+    <td><strong>modelDataLabelField</strong></td>
+    <td>String</td>
+    <td>Cartesian chart data label field with respect to model's attribute alias. Only applicable for cartesian chart type report connector. </td>
+</tr>
+<tr>
+    <td>14</td>
+    <td><strong>modelDataValueField</strong></td>
+    <td>String</td>
+    <td>Cartesian chart data value field with respect to model's attribute alias. Only applicable for cartesian chart type report connector. </td>
+</tr>
+<tr>
+    <td>15</td>
+    <td><strong>modelSeriesGroupField</strong></td>
+    <td>String</td>
+    <td>Cartesian chart data series group field with respect to model's attribute alias. Only applicable for cartesian chart type report connector.</td>
+</tr>
+<tr>
+    <td>16</td>
+    <td><strong>templateSeries</strong></td>
+    <td>List of <strong>TemplateSeries</strong> JSON object(s)</td>
+    <td>Cartesian chart data series list. Only applicable for cartesian chart type report connector.</td>
+</tr>
+<tr>
+    <td>17</td>
+    <td><strong>categoryName</strong></td>
+    <td>String</td>
+    <td>Pie chart category name. RESERVED. not in used. Only applicable for pie chart type report connector. </td>
+</tr>
+<tr>
+    <td>18</td>
+    <td><strong>modelCategoryField</strong></td>
+    <td>String</td>
+    <td>Pie chart category field with respect to model's attribute alias. Only applicable for pie chart type report connector.</td>
+</tr>
+<tr>
+    <td>19</td>
+    <td><strong>modelDataField</strong></td>
+    <td>String</td>
+    <td>Pie chart data field with respect to model's attribute alias. Only applicable for pie chart type report connector.</td>
+</tr>
+<tr>
+    <td>20</td>
+    <td><strong>dataTypeFormat</strong></td>
+    <td>String</td>
+    <td>Pie chart data format. Valid value : <strong>VALUE, PERCENT</strong>. Only applicable for pie chart type report connector. </strong></td>
 </tr>
 </table>
