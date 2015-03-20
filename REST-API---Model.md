@@ -4,16 +4,22 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#6-models"><strong>Models</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -21,16 +27,22 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> POST</td>
+    <td><strong>Method</strong></td><td> POST</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -38,16 +50,22 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> PUT </td>
+    <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> application/json </td>
+    <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -55,16 +73,22 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> GET</td>
+    <td><strong>Method</strong></td><td> GET</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/mdoels/{modelId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/mdoels/{modelId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -72,16 +96,22 @@ TODO: implements security
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> DELETE</td>
+    <td><strong>Method</strong></td><td> DELETE</td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId} </td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td> - </td>
+    <td><strong>Content-type</strong></td><td> - </td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> - </td>
 </tr>
 </table>
 
@@ -91,16 +121,22 @@ Derive the model's attribute based on select table ("Simple table") or provided 
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> PUT </td>
+    <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/deriveModelAttributes</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/deriveModelAttributes</td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td>application/json</td>
+    <td><strong>Content-type</strong></td><td>application/json</td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -110,19 +146,25 @@ Generate the preview result based on model attribute(s). Default max. 20 result(
 
 <table>
 <tr>
-<td><strong>Method</strong></td><td> POST </td>
+    <td><strong>Method</strong></td><td> POST </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/generatePreview</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/generatePreview</td>
 </tr>
 <tr>
-<td><strong>Optional Query Param</strong></td><td>maxRow</td>
+    <td><strong>Optional Query Param</strong></td><td>maxRow</td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td>application/json</td>
+    <td><strong>Content-type</strong></td><td>application/json</td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#7-model"><strong>Model</strong></a> JSON type object </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result"><strong>ModelResutl</strong></a> JSON type object </td>
 </tr>
 </table>
 
@@ -135,15 +177,21 @@ Retrieve the unique value for model's given attribute field specified by query p
 <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-<td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId}/uniqueDataField</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId}/uniqueDataField</td>
 </tr>
 <tr>
-<td><strong>Query Param</strong></td><td>dataField</td>
+    <td><strong>Query Param</strong></td><td>dataField</td>
 </tr>
 <tr>
-<td><strong>Content-type</strong></td><td>-</td>
+    <td><strong>Content-type</strong></td><td>-</td>
 </tr>
 <tr>
-<td><strong>Accept</strong></td><td>application/json </td>
+    <td><strong>Request Body</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#10-model-result"><strong>ModelResutl</strong></a> JSON type object </td>
 </tr>
 </table>
