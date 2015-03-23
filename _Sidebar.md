@@ -12,7 +12,7 @@
     1. Class Diagram
  * [Report Connector](https://github.com/ReportEOrg/ReportE/wiki/Report-Connector-%28a.k.a.-Template%29)
    1. [Simple Chart DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Simple-Chart-Report-Template-DB-ERD)
-    1. Simple Cross Tab DB ERD Diagram
+    1. [Simple Cross Tab DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/Simple-Cross-Tab-DB-ERD-Diagram)
     1. Composite Layout DB ERD Diagram
  * [Report Generation](https://github.com/ReportEOrg/ReportE/wiki/Report-Generation)
  * [REST API](https://github.com/ReportEOrg/ReportE/wiki/REST-API)
