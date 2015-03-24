@@ -19,7 +19,7 @@ TODO: implements security on REST API
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#1-datasources"><strong>DataSources</strong></a> JSON type object</td>
+    <td><strong>Response Body</strong></td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a1-datasources"><strong>DataSources</strong></a> JSON type object</td>
 </tr>
 </table>
 e.g. 
@@ -42,13 +42,13 @@ e.g.
     <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-    <td><strong>Request Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+    <td><strong>Request Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 <tr>
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -65,13 +65,13 @@ e.g.
     <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-    <td><strong>Request Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+    <td><strong>Request Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 <tr>
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -94,7 +94,7 @@ e.g.
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#2-datasource"><strong>DataSource</strong></a> JSON type object</td>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a2-datasource"><strong>DataSource</strong></a> JSON type object</td>
 </tr>
 </table>
 
@@ -141,6 +141,6 @@ e.g.
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#4-tables"><strong>Tables</strong></a> JSON type object</td>
+    <td><strong>Response Body</td><td><a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#a4-tables"><strong>Tables</strong></a> JSON type object</td>
 </tr>
 </table>
