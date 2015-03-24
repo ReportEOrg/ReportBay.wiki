@@ -689,7 +689,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## C7. CrossTabTemplate
+## C7. CrossTabTemplateDetail
 
 <table>
 <tr>
