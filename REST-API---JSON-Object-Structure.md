@@ -1,4 +1,4 @@
-## 1. DataSources
+## A1. DataSources
 
 An envelope for holding multiple **Datasource** JSON object(s)
 
@@ -17,7 +17,7 @@ An envelope for holding multiple **Datasource** JSON object(s)
 </tr>
 </table>
 
-## 2. DataSource
+## A2. DataSource
 
 Data source configuration details
 
@@ -84,7 +84,7 @@ Data source configuration details
 </tr>
 </table>
 
-## 3. DatabaseType
+## A3. DatabaseType
 
 Database type and driver details
 
@@ -127,7 +127,7 @@ Database type and driver details
 </tr>
 </table>
 
-## 4. Tables
+## A4. Tables
 
 An envelope for holding multiple **Table** JSON object(s)
 
@@ -146,7 +146,7 @@ An envelope for holding multiple **Table** JSON object(s)
 </tr>
 </table>
 
-## 5. Table
+## A5. Table
 
 <table>
 <tr>
@@ -169,7 +169,7 @@ An envelope for holding multiple **Table** JSON object(s)
 </tr>
 </table>
 
-## 6. Models
+## B1. Models
 
 An envelope for holding multiple **Model** JSON object(s)
 
@@ -188,7 +188,7 @@ An envelope for holding multiple **Model** JSON object(s)
 </tr>
 </table>
 
-## 7. Model
+## B2. Model
 
 <table>
 <tr>
@@ -247,7 +247,7 @@ An envelope for holding multiple **Model** JSON object(s)
 </tr>
 </table>
 
-## 8. AttributeBindings
+## B3. AttributeBindings
 
 Attribute bindings between model's logic attribute vs table actual field
 
@@ -290,7 +290,7 @@ Attribute bindings between model's logic attribute vs table actual field
 </tr>
 </table>
 
-## 9. Model Query
+## B4. Model Query
 
 <table>
 <tr>
@@ -319,7 +319,7 @@ Attribute bindings between model's logic attribute vs table actual field
 </tr>
 </table>
 
-## 10. Model Result
+## B5. Model Result
 
 Envelope for holding model related result
 
@@ -356,7 +356,7 @@ Envelope for holding model related result
 </tr>
 </table>
 
-## 11. ReportConnectors
+## C1. ReportConnectors
 
 Envelope for holding **ReportConnector** JSON object(s)
 
@@ -375,7 +375,7 @@ Envelope for holding **ReportConnector** JSON object(s)
 </tr>
 </table>
 
-## 12. ReportConnector
+## C2. ReportConnector
 
 Flatten container to support various type of report connector(a.k.a. template)
 
@@ -388,15 +388,49 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 <tr>
     <td>1</td>
-    <td><strong>id</strong></td>
-    <td>Integer</td>
-    <td>Identity key for report connector</td>
+    <td><strong>type</strong></td>
+    <td>String</td>
+    <td>Type of report connector. Valid values: <strong>AREA,BAR,COLUMN,LINE,PIE,CROSSTAB</strong></td>
 </tr>
 <tr>
     <td>2</td>
-    <td><strong>name</strong></td>
-    <td>String</td>
-    <td>Report connector's name</td>
+    <td><strong>cartesianChartTemplate</strong></td>
+    <td><strong>CartesianChartTemplate</strong> JSON object</td>
+    <td>Valid ONLY for type <strong>AREA,BAR,COLUMN,LINE</strong> </td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>pieChartTemplate</strong></td>
+    <td><strong>PieChartTemplate</strong> JSON object</td>
+    <td>Valid ONLY for type <strong>PIE</strong></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>crossTabTemplate</strong></td>
+    <td><strong>CrossTabTemplate</strong> JSON object</td>
+    <td>Valid ONLY for type <strong>CROSSTAB</strong></td>
+</tr>
+</table>
+
+## C3. CartesianChartTemplate
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for cartesian (Area, Bar, Column, Line) chart template</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>modelId</strong></td>
+    <td>Integer</td>
+    <td>referenced model's id</td>
 </tr>
 <tr>
     <td>3</td>
@@ -406,109 +440,91 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 <tr>
     <td>4</td>
-    <td><strong>model</strong></td>
-    <td><strong>Model</strong> JSON object</td>
-    <td>Model used by report connector</td>
+    <td><strong>reportQuery</strong></td>
+    <td> Map </td>
+    <td>always set to null, Not in used</td>
 </tr>
 <tr>
     <td>5</td>
-    <td><strong>chartType</strong></td>
+    <td><strong>templateName</strong></td>
     <td>String</td>
-    <td>only applicable for chart type report connector. Valid values: <strong>AREA, BAR, COLUMN, LINE, PIE</strong></td>
+    <td>Report connector's name</td>
 </tr>
 <tr>
     <td>6</td>
-    <td><strong>chartTitle</strong></td>
+    <td><strong>reportTemplateType</strong></td>
     <td>String</td>
-    <td>Chart title. Only applicable for chart type report connector. </strong></td>
+    <td>Report connector type. READ Only. Valid value: <strong>SIMPLE, CUSTOM</strong></td>
 </tr>
 <tr>
     <td>7</td>
-    <td><strong>showLegend</strong></td>
-    <td>boolean</td>
-    <td>Flag to show/hide chart's legend. Only applicable for chart type report connector. </strong></td>
+    <td><strong>title</strong></td>
+    <td>String</td>
+    <td>chart title.</td>
 </tr>
 <tr>
     <td>8</td>
-    <td><strong>showDataLabel</strong></td>
+    <td><strong>showLegend</strong></td>
     <td>boolean</td>
-    <td>Flag to show/hide chart's data label. Only applicable for chart type report connector. </strong></td>
+    <td>Flag to show/hide chart's legend. </td>
 </tr>
 <tr>
     <td>9</td>
-    <td><strong>xAxisTitle</strong></td>
-    <td>String</td>
-    <td>X-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+    <td><strong>showDataLabel</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's data label.</td>
 </tr>
 <tr>
     <td>10</td>
-    <td><strong>yAxisTitle</strong></td>
+    <td><strong>xAxisTitle</strong></td>
     <td>String</td>
-    <td>Y-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+    <td>X-Axis title.</td>
 </tr>
 <tr>
     <td>11</td>
-    <td><strong>showXAxis</strong></td>
-    <td>boolean</td>
-    <td>Flag to show/hide chart's X-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+    <td><strong>yAxisTitle</strong></td>
+    <td>String</td>
+    <td>Y-Axis title.</td>
 </tr>
 <tr>
     <td>12</td>
-    <td><strong>showYAxis</strong></td>
+    <td><strong>showXAxis</strong></td>
     <td>boolean</td>
-    <td>Flag to show/hide chart's Y-Axis title. Only applicable for cartesian chart type report connector. </strong></td>
+    <td>Flag to show/hide chart's X-Axis title.</td>
 </tr>
 <tr>
     <td>13</td>
-    <td><strong>modelDataLabelField</strong></td>
-    <td>String</td>
-    <td>Cartesian chart data label field with respect to model's attribute alias. Only applicable for cartesian chart type report connector. </td>
+    <td><strong>showYAxis</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's Y-Axis title.</td>
 </tr>
 <tr>
     <td>14</td>
-    <td><strong>modelDataValueField</strong></td>
+    <td><strong>modelDataLabelField</strong></td>
     <td>String</td>
-    <td>Cartesian chart data value field with respect to model's attribute alias. Only applicable for cartesian chart type report connector. </td>
+    <td>data label field with respect to model's attribute alias.</td>
 </tr>
 <tr>
     <td>15</td>
-    <td><strong>modelSeriesGroupField</strong></td>
+    <td><strong>modelDataValueField</strong></td>
     <td>String</td>
-    <td>Cartesian chart data series group field with respect to model's attribute alias. Only applicable for cartesian chart type report connector.</td>
+    <td>data value field with respect to model's attribute alias.</td>
 </tr>
 <tr>
     <td>16</td>
-    <td><strong>templateSeries</strong></td>
-    <td>List of <strong>TemplateSeries</strong> JSON object(s)</td>
-    <td>Cartesian chart data series list. Only applicable for cartesian chart type report connector.</td>
+    <td><strong>modelSeriesGroupField</strong></td>
+    <td>String</td>
+    <td>data series group field with respect to model's attribute alias.</td>
 </tr>
 <tr>
     <td>17</td>
-    <td><strong>categoryName</strong></td>
-    <td>String</td>
-    <td>Pie chart category name. RESERVED. not in used. Only applicable for pie chart type report connector. </td>
-</tr>
-<tr>
-    <td>18</td>
-    <td><strong>modelCategoryField</strong></td>
-    <td>String</td>
-    <td>Pie chart category field with respect to model's attribute alias. Only applicable for pie chart type report connector.</td>
-</tr>
-<tr>
-    <td>19</td>
-    <td><strong>modelDataField</strong></td>
-    <td>String</td>
-    <td>Pie chart data field with respect to model's attribute alias. Only applicable for pie chart type report connector.</td>
-</tr>
-<tr>
-    <td>20</td>
-    <td><strong>dataTypeFormat</strong></td>
-    <td>String</td>
-    <td>Pie chart data format. Valid value : <strong>VALUE, PERCENT</strong>. Only applicable for pie chart type report connector. </strong></td>
+    <td><strong>templateSeries</strong></td>
+    <td>List of <strong>TemplateSeries</strong> JSON object(s)</td>
+    <td>data series list.</td>
 </tr>
 </table>
 
-## 13. TemplateSeries
+## C4. TemplateSeries
 
 <table>
 <tr>
@@ -537,7 +553,197 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## 14. Report
+## C5. PieChartTemplate
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for cartesian (Area, Bar, Column, Line) chart template</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>modelId</strong></td>
+    <td>Integer</td>
+    <td>referenced model's id</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>reportDisplayName</strong></td>
+    <td>String</td>
+    <td>Generated report name</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>reportQuery</strong></td>
+    <td> Map </td>
+    <td>always set to null, Not in used</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>templateName</strong></td>
+    <td>String</td>
+    <td>Report connector's name</td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>reportTemplateType</strong></td>
+    <td>String</td>
+    <td>Report connector type. READ Only. Valid value: <strong>SIMPLE, CUSTOM</strong></td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>title</strong></td>
+    <td>String</td>
+    <td>chart title.</td>
+</tr>
+<tr>
+    <td>8</td>
+    <td><strong>showLegend</strong></td>
+    <td>boolean</td>
+    <td>Flag to show/hide chart's legend. </td>
+</tr>
+<tr>
+    <td>9</td>
+    <td><strong>categoryName</strong></td>
+    <td>String</td>
+    <td>category name. RESERVED. not in used.</td>
+</tr>
+<tr>
+    <td>10</td>
+    <td><strong>modelCategoryField</strong></td>
+    <td>String</td>
+    <td>category field with respect to model's attribute alias.</td>
+</tr>
+<tr>
+    <td>11</td>
+    <td><strong>modelDataField</strong></td>
+    <td>String</td>
+    <td>data field with respect to model's attribute alias.</td>
+</tr>
+<tr>
+    <td>12</td>
+    <td><strong>dataTypeFormat</strong></td>
+    <td>String</td>
+    <td>data format. Valid value : <strong>VALUE, PERCENT</strong>.</td>
+</tr>
+</table>
+
+## C6. CrossTabTemplate
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for cartesian (Area, Bar, Column, Line) chart template</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>modelId</strong></td>
+    <td>Integer</td>
+    <td>referenced model's id</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>reportDisplayName</strong></td>
+    <td>String</td>
+    <td>Generated report name</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>reportQuery</strong></td>
+    <td> Map </td>
+    <td>always set to null, Not in used</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>templateName</strong></td>
+    <td>String</td>
+    <td>Report connector's name</td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>reportTemplateType</strong></td>
+    <td>String</td>
+    <td>Report connector type. READ Only. Valid value: <strong>SIMPLE, CUSTOM</strong></td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>crossTabDetail</strong></td>
+    <td>List of <strong>CrossTabTemplateDetail</strong> JSON object(s)</td>
+    <td>cross tab details</td>
+</tr>
+</table>
+
+## C7. CrossTabTemplate
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>attributeDisplayName</strong></td>
+    <td>String</td>
+    <td>attribute display name</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>attributeDisplaySequence</strong></td>
+    <td>Integer</td>
+    <td>attribute display sequence</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>fieldType</strong></td>
+    <td>String</td>
+    <td>Valid values : <strong>ROW, COLUMN</strong></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>groupOrAggregate</strong></td>
+    <td>String</td>
+    <td>Valid values : <strong>GROUPING, AGGREGATE</strong></td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>modelAttributeName</strong></td>
+    <td>String</td>
+    <td>model attribute name</td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>sqlFunction</strong></td>
+    <td>String</td>
+    <td>Valid values : <strong>GROUPBY, AVG, COUNT, FIRST, LAST, MAX, MIN, SUM</strong></td>
+</tr>
+<tr>
+    <td>7</td>
+    <td><strong>sqltype</strong></td>
+    <td>String</td>
+    <td>Valid values : <strong>ARRAY, BIGINT, BINARY, BIT, BLOB, BOOLEAN, CHAR, CLOB, DATALINK, DATE, 
+	DECIMAL, DISTINCT, DOUBLE, FLOAT, INTEGER, JAVA_OBJECT, LONGNVARCHAR, LONGVARBINARY, LONGVARCHAR, NCHAR, NCLOB, NULL, NUMERIC, NVARCHAR, OTHER, REAL, REF, ROWID, SMALLINT, SQLXML, STRUCT, TIME, TIMESTAMP,  TINYINT, VARBINARY, VARCHAR</strong></td>
+</tr>
+</table>
+
+## D1. Report
 
 Envelope for holding various report details
 
@@ -566,9 +772,15 @@ Envelope for holding various report details
     <td><strong>PieChartReport</strong> JSON object</td>
     <td>Only valid for type <strong>PIE</strong></td>
 </tr>
+<tr>
+    <td>4</td>
+    <td><strong>crossTabReport</strong></td>
+    <td><strong>CrossTabReport</strong> JSON object</td>
+    <td>Only valid for type <strong>CROSSTAB</strong></td>
+</tr>
 </table>
 
-## 15. CartesianChartReport
+## D2. CartesianChartReport
 
 <table>
 <tr>
@@ -639,7 +851,7 @@ Envelope for holding various report details
 </tr>
 </table>
 
-## 16. ChartSeries
+## D3. ChartSeries
 
 Cartesian chart's series
 
@@ -664,7 +876,7 @@ Cartesian chart's series
 </tr>
 </table>
 
-## 17. PieChartReport
+## D4. PieChartReport
 
 <table>
 <tr>
@@ -717,3 +929,107 @@ Cartesian chart's series
 </tr>
 </table>
 
+## D5. CrossTabReport
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>reportName</strong></td>
+    <td>String</td>
+    <td>Name of report</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>reportType</strong></td>
+    <td>String</td>
+    <td>Report classification type. Valid value: <strong> SIMPLE</strong> for chart type report, <strong>CUSTOM</strong> for composite type report</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>attributes</strong></td>
+    <td>List of <strong>CrossTabAttribute</strong> JSON object(s)</td>
+    <td></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>resultSet</strong></td>
+    <td>List of Map</td>
+    <td></td>
+</tr>
+</table>
+
+## D6. CrossTabAttribute
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>attributeDisplaySequence</strong></td>
+    <td>Integer</td>
+    <td>attribute display sequence</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>fieldType</strong></td>
+    <td>String</td>
+    <td>Valid values : <strong>ROW, COLUMN</strong></td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>groupOrAggregate</strong></td>
+    <td>String</td>
+    <td>Valid values : <strong>GROUPING, AGGREGATE</strong></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>metaData</strong></td>
+    <td><strong>MetaData</strong> JSON object</td>
+    <td></td>
+</tr>
+</table>
+
+## D7. MetaData
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>className</strong></td>
+    <td>String</td>
+    <td></td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>label</strong></td>
+    <td>String</td>
+    <td></td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>order</strong></td>
+    <td>Integer</td>
+    <td></td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>typeName</strong></td>
+    <td>String</td>
+    <td></td>
+</tr>
+</table>
