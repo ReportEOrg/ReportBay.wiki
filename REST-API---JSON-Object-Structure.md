@@ -370,12 +370,41 @@ Envelope for holding **ReportConnector** JSON object(s)
 <tr>
     <td>1</td>
     <td><strong>connectors</strong></td>
-    <td>List of <strong>ReportConnector</strong> JSON object(s)</td>
+    <td>List of <strong>LiteReportConnector</strong> JSON object(s)</td>
     <td></td>
 </tr>
 </table>
 
-## C2. ReportConnector
+## C2. LiteReportConnector
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for report connector</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Name of report connector</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>reportDisplayName</strong></td>
+    <td>String</td>
+    <td>Display name of report genereated from connector connector setting</td>
+</tr>
+</table>
+
+## C3. ReportConnector
 
 Flatten container to support various type of report connector(a.k.a. template)
 
@@ -412,7 +441,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## C3. CartesianChartTemplate
+## C4. CartesianChartTemplate
 <table>
 <tr>
     <th>#</th>
@@ -524,7 +553,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## C4. TemplateSeries
+## C5. TemplateSeries
 
 <table>
 <tr>
@@ -553,7 +582,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## C5. PieChartTemplate
+## C6. PieChartTemplate
 
 <table>
 <tr>
@@ -636,7 +665,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## C6. CrossTabTemplate
+## C7. CrossTabTemplate
 
 <table>
 <tr>
@@ -689,7 +718,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 </table>
 
-## C7. CrossTabTemplateDetail
+## C8. CrossTabTemplateDetail
 
 <table>
 <tr>
