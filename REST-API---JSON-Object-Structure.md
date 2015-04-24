@@ -1102,12 +1102,18 @@ Cartesian chart's series
 </tr>
 <tr>
     <td>3</td>
+    <td><strong>reportConnectorId</strong></td>
+    <td>Integer</td>
+    <td>report connector id that will be processed by scheduler </td>
+</tr>
+<tr>
+    <td>4</td>
     <td><strong>callbackUrl</strong></td>
     <td>String</td>
     <td>Optional call back url for schedule task</td>
 </tr>
 <tr>
-    <td>4</td>
+    <td>5</td>
     <td><strong>schedule</strong></td>
     <td><strong>Schedule</strong> JSON object type</td>
     <td> </td>
