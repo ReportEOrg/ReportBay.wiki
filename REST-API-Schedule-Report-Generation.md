@@ -65,7 +65,7 @@ TODO: implements security
     <td><strong>Accept</strong></td><td>application/json </td>
 </tr>
 <tr>
-    <td><strong>Response Body</strong></td><td> ScheduleTask JSON type object</td>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#e2-scheduletask"><strong>ScheduleTask</strong></a> JSON type object</td>
 </tr>
 </table>
 
