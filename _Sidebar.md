@@ -20,6 +20,7 @@
     * [Model API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Model)
     * [Report Connector API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Report-Connector)
     * [Report Generation API](https://github.com/ReportEOrg/ReportE/wiki/REST-API---Report-Generation)
+    * [Publish API](https://github.com/ReportEOrg/ReportE/wiki/REST-API-Publish-Report)
     * [Schedule Report Generation API](https://github.com/ReportEOrg/ReportE/wiki/REST-API-Schedule-Report-Generation)
     * [Sample Sequence Diagrams](https://github.com/ReportEOrg/ReportE/wiki/REST-API-Sample-Sequence-Diagrams)
     * [JSON Structures](https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure)
