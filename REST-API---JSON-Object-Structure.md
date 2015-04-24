@@ -1113,3 +1113,49 @@ Cartesian chart's series
     <td> </td>
 </tr>
 </table>
+
+## E3. Schedule
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>year</strong></td>
+    <td>String</td>
+    <td>Valid value : 1970 to 2099 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 2015-2016) <br> , : value separator (e.g. 2015, 2016) <br> / : increments </td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>month</strong></td>
+    <td>String</td>
+    <td>Valid value : 1 to 12 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 1-12) <br> , : value separator (e.g. 1, 3, 5) <br> / : increments </td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>dayOfWeek</strong></td>
+    <td>String</td>
+    <td>Valid value: 1 to 7 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 1-7) <br> , : value separator (e.g. 1, 3, 5) <br> / : increments <br> L : Last day of week  </td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>dayOfMonth</strong></td>
+    <td>String</td>
+    <td>Valid value: 1 to 31 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 1-10) <br> , : value separator (e.g. 1, 3, 5) <br> / : increments <br> L : Last day of week <br> W : weekday </td>
+</tr>
+<tr>
+    <td>5</td>
+    <td><strong>hour</strong></td>
+    <td>String</td>
+    <td>Valid value: 0 to 23 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 1-10) <br> , : value separator (e.g. 1, 3, 5) <br> / : increments </td>
+</tr>
+<tr>
+    <td>6</td>
+    <td><strong>minute</strong></td>
+    <td>String</td>
+    <td>Valid value: 0 to 59 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 1-10) <br> , : value separator (e.g. 1, 3, 5) <br> / : increments </td>
+</tr>
+</table>
