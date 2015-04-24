@@ -1062,3 +1062,54 @@ Cartesian chart's series
     <td></td>
 </tr>
 </table>
+
+## E1. ScheduleTasks
+
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>scheduleTasks</strong></td>
+    <td>List of <strong>ScheduleTask</strong> JSON object</td>
+    <td></td>
+</tr>
+</table>
+
+## E2. ScheduleTask
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>id</strong></td>
+    <td>Integer</td>
+    <td>Identity key for schedule task</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>name</strong></td>
+    <td>String</td>
+    <td>Name of schedule task</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>callbackUrl</strong></td>
+    <td>String</td>
+    <td>Optional call back url for schedule task</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td><strong>schedule</strong></td>
+    <td><strong>Schedule</strong> JSON object type</td>
+    <td> </td>
+</tr>
+</table>
