@@ -49,3 +49,5 @@ Publish content provided by UI framework based on the publish configuration of c
     <td><strong>Response Body</strong></td><td> - </td>
 </tr>
 </table>
+
+Note: Please refer to individual publish service for parameters required
