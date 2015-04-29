@@ -40,7 +40,7 @@ Publish content provided by UI framework based on the publish configuration of c
     <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-    <td><strong>Request Body</strong></td><td> Publish JSON type object </td> 
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#f1-publish"><strong>Publish</strong></a> JSON type object </td> 
 </tr>
 <tr>
     <td><strong>Accept</strong></td><td>application/json </td>
