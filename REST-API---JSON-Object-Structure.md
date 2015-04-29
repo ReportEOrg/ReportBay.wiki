@@ -1165,3 +1165,32 @@ Cartesian chart's series
     <td>Valid value: 0 to 59 <br> Additional cron expression character supported.<br> *: wildcard <br> - : range (e.g. 1-10) <br> , : value separator (e.g. 1, 3, 5) <br> / : increments </td>
 </tr>
 </table>
+
+## F1. Publish
+<table>
+<tr>
+    <th>#</th>
+    <th>Attribute Name</th>
+    <th>Attribute Type</th>
+    <th>Remarks</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td><strong>option</strong></td>
+    <td>String</td>
+    <td>publish option: e.g. "Drop Box" </td>
+</tr>
+<tr>
+    <td>2</td>
+    <td><strong>publishName</strong></td>
+    <td>String</td>
+    <td>publish file name (with file extension if applicable)</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td><strong>params</strong></td>
+    <td>Properties</td>
+    <td>Publish service required parameters in key value pair, please refer to individual publish service requirement on parameter(s) name</td>
+</tr>
+
+</table>
