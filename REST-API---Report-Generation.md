@@ -67,3 +67,25 @@ TODO: implements security
     <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#d1-report"><strong>Report</strong></a> JSON type object</td>
 </tr>
 </table>
+
+### 3. Retrieve Snap Shot Report for Given Report Id
+<table>
+<tr>
+    <td><strong>Method</strong></td><td> GET </td>
+</tr>
+<tr>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/snapshot/{reportId} </td>
+</tr>
+<tr>
+    <td><strong>Content-type</strong></td><td> - </td>
+</tr>
+<tr>
+    <td><strong>Request Body</strong></td><td>-</td>
+</tr>
+<tr>
+    <td><strong>Accept</strong></td><td>application/json </td>
+</tr>
+<tr>
+    <td><strong>Response Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#d1-report"><strong>Report</strong></a> JSON type object</td>
+</tr>
+</table>
