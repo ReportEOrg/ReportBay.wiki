@@ -1,3 +1,5 @@
+![Report TEmplate DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/image/crosstab_report_template_ERD.png)
+
 Table name: **crosstab_report_template**
 
 This table will store the generalized crosstab type report template configuration. Joined with **report_template** main table using discriminator "**X**"
