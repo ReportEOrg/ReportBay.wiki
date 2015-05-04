@@ -5,9 +5,9 @@
 The project maven structure is organized in the following way
 
 * reporte <br/>
+ * log4j2-config<br/>
  * report-common <br/>
  * report-ear <br/>
- * report-web <br/>
  * report-rest <br/>
  * report-features <br/>
    * report-[feature] <br/>
@@ -15,9 +15,9 @@ The project maven structure is organized in the following way
 |Maven Module | Packaging | Remarks| 
 |----|----|------|
 | reporte | pom | Root folder |
+| log4j2-config | jar | log4j2 configuration jar file |
 | report-common | jar | Common code reference across whole project |
 | report-ear | ear | EAR wrapper for packaging modules into EAR file |
-| report-web | war | Contain the web related, e.g. JSF, etc. |
 | report-rest | war | Contain the REST API endpoints hosted as web application |
 | report-features | pom | Parent folder for all features |
 | report-[feature] | jar/ejb | feature specific sub module |
