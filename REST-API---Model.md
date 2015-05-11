@@ -124,7 +124,7 @@ Derive the model's attribute based on select table ("Simple table") or provided 
     <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/deriveModelAttributes</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/derivemodelattributes</td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td>application/json</td>
@@ -149,7 +149,7 @@ Generate the preview result based on model attribute(s). Default max. 20 result(
     <td><strong>Method</strong></td><td> POST </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/generatePreview</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/generatepreview</td>
 </tr>
 <tr>
     <td><strong>Optional Query Param</strong></td><td>maxRow</td>
@@ -177,7 +177,7 @@ Retrieve the unique value for model's given attribute field specified by query p
 <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId}/uniqueDataField</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/{modelId}/uniquedatafield</td>
 </tr>
 <tr>
     <td><strong>Query Param</strong></td><td>dataField</td>
