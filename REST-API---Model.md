@@ -149,7 +149,7 @@ Generate the preview result based on model attribute(s). Default max. 20 result(
     <td><strong>Method</strong></td><td> POST </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/generatepreview</td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/models/preview</td>
 </tr>
 <tr>
     <td><strong>Optional Query Param</strong></td><td>maxRow</td>
