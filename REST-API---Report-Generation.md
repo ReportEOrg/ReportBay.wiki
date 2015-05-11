@@ -7,7 +7,7 @@ TODO: implements security
     <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/{reportConnectorId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reports/previewconnector/{reportConnectorId} </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> - </td>
@@ -30,7 +30,7 @@ TODO: implements security
     <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/generateReportPreview </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reports/preview </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> application/json </td>
@@ -52,7 +52,7 @@ TODO: implements security
     <td><strong>Method</strong></td><td> POST</td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/gensnapshots/{reportConnectorId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reports/snapshots/{reportConnectorId} </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> - </td>
@@ -74,7 +74,7 @@ TODO: implements security
     <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/snapshots/{reportId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reports/{reportId} </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> - </td>
@@ -90,13 +90,14 @@ TODO: implements security
 </tr>
 </table>
 
-### 5. Retrieve Snap Shot Reports
+### 5. Retrieve Reports 
+Returned reports include both on demand report (from template) or snap shot reports
 <table>
 <tr>
     <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reportgen/snapshots </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/reports </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> - </td>
