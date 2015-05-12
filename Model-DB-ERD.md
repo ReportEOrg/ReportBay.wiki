@@ -1,4 +1,4 @@
-![Model ERD Diagram](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportE/image/model_ERD.png)
+![Model ERD Diagram](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/image/model_ERD.png)
 
 **Note:** Field size subject to change
 
