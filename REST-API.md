@@ -1,1 +1,1 @@
-The REST API features will facilitate the support of external party to utilize the reportE core services
+The REST API features will facilitate the support of external party to utilize the ReportBay core services
