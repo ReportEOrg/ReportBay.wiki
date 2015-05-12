@@ -1,4 +1,4 @@
-![Logo](https://github.com/ReportEOrg/ReportBay/wiki/image/reporte.gif)
+![Logo](https://github.com/ReportEOrg/ReportBay/wiki/image/reportbay.gif)
 
 
 Welcome to the ReportBay wiki!
