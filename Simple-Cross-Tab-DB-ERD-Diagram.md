@@ -1,4 +1,4 @@
-![Report TEmplate DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/image/crosstab_report_template_ERD.png)
+![Report TEmplate DB ERD Diagram](https://github.com/ReportEOrg/ReportBay/wiki/image/crosstab_report_template_ERD.png)
 
 Table name: **crosstab_report_template**
 
