@@ -1,5 +1,5 @@
 
-![Data Source Configuration DB ERD Diagram](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportE/image/datasource_ERD.png)
+![Data Source Configuration DB ERD Diagram](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/image/datasource_ERD.png)
 
 **Note:** All field size subject to changes
 
