@@ -4,7 +4,7 @@
 
 The project maven structure is organized in the following way
 
-* reporte <br/>
+* reportbay <br/>
  * log4j2-config<br/>
  * report-common <br/>
  * report-ear <br/>
@@ -14,7 +14,7 @@ The project maven structure is organized in the following way
 
 |Maven Module | Packaging | Remarks| 
 |----|----|------|
-| reporte | pom | Root folder |
+| reportbay | pom | Root folder |
 | log4j2-config | jar | log4j2 configuration jar file |
 | report-common | jar | Common code reference across whole project |
 | report-ear | ear | EAR wrapper for packaging modules into EAR file |
@@ -27,7 +27,7 @@ The project maven structure is organized in the following way
 ***
 
 Each feature specific module is organized in the following main structure
-* org.reporte
+* org.reportbay
  * [feature]
    * dao
      * impl
