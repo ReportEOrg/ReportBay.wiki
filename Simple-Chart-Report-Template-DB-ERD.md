@@ -1,4 +1,4 @@
-![Report TEmplate DB ERD Diagram](https://github.com/ReportEOrg/ReportE/wiki/image/report_template_ERD.png)
+![Report TEmplate DB ERD Diagram](https://github.com/ReportEOrg/ReportBay/wiki/image/report_template_ERD.png)
 
 **NOTE:** Field size subject to change
 
