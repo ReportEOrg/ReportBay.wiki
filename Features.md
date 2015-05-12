@@ -1,4 +1,4 @@
-This page will describe the features of ReportE project
+This page will describe the features of ReportBay project
 
 Below are the planned features
 
