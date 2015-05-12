@@ -9,7 +9,7 @@ Base on the credential info in login session, retrieve the publish option(s) con
     <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/publish/options </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{ReportBay webapp context}/api/publish/options </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> - </td>
@@ -34,13 +34,13 @@ Publish content provided by UI framework based on the publish configuration of c
     <td><strong>Method</strong></td><td> POST </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{reportE webapp context}/api/publish </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{ReportBay webapp context}/api/publish </td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> application/json </td>
 </tr>
 <tr>
-    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportE/wiki/REST-API---JSON-Object-Structure#f1-publish"><strong>Publish</strong></a> JSON type object </td> 
+    <td><strong>Request Body</strong></td><td> <a href="https://github.com/ReportEOrg/ReportBay/wiki/REST-API---JSON-Object-Structure#f1-publish"><strong>Publish</strong></a> JSON type object </td> 
 </tr>
 <tr>
     <td><strong>Accept</strong></td><td>application/json </td>
