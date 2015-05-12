@@ -34,7 +34,7 @@ Edit the **standalone.xml** to add the following.
 
 1. Add the following DataSource element <br>
 `<datasource jta="true" jndi-name="java:jboss/datasources/MySQLDS" pool-name="reportEDS" enabled="true" use-ccm="true">`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;`<connection-url>jdbc:mysql://localhost/reporte?autoReconnectForPools=true</connection-url>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`<connection-url>jdbc:mysql://localhost/reportbay?autoReconnectForPools=true</connection-url>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`<driver-class>com.mysql.jdbc.Driver</driver-class>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`<driver>mysql</driver>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`<security>`<br>
