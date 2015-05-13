@@ -3,7 +3,7 @@
 * [Development Environment Setup](https://github.com/ReportEOrg/ReportBay/wiki/Development-Environment-Setup)
  * [WildFly MySQL Driver Setup](https://github.com/ReportEOrg/ReportBay/wiki/WildFly-Setup)
  * [Eclipse IDE Setup](https://github.com/ReportEOrg/ReportBay/wiki/Eclipse-IDE-Setup)
- * [DB Table Primary Key Generation](https://github.com/ReportEOrg/ReportBay/wiki/DB-Table-Primary-Key-Id-Generation)
+ * [Database Schema Setup](https://github.com/ReportEOrg/ReportBay/wiki/Database-Schema)
 * [Features](https://github.com/ReportEOrg/ReportBay/wiki/Features)
  * [Data Source Configuration](https://github.com/ReportEOrg/ReportBay/wiki/Data-Source-Configuration)
    1. [DB ERD Diagram](https://github.com/ReportEOrg/ReportBay/wiki/DataSource-DB-ERD)
