@@ -28,3 +28,10 @@ Below are list of tables and their generator name
 | Report Connector | report_template   | ReportTemplate_Gen       |
 | Report Connector | template_series   | ReportTemplateSeries_Gen |
 | Report Generation| report_snap_shot  | ReportSnapShot_Gen       |
+
+Below are list of script by features in sequence
+1. [id generation](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/db_scripts/00_id_gen.sql)
+2. [datasource](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/db_scripts/01_datasource.sql)
+3. [model](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/db_scripts/02_model.sql)
+4. [report connector](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/db_scripts/03_report_connector.sql)
+5. [report snapshot](https://raw.githubusercontent.com/wiki/ReportEOrg/ReportBay/db_scripts/04_report_snapshot.sql)
