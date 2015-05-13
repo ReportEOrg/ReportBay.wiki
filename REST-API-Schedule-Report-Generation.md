@@ -53,7 +53,7 @@ TODO: implements security
     <td><strong>Method</strong></td><td> PUT </td>
 </tr>
 <tr>
-    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{ReportBay webapp context}/api/schedules/{scheduleTaskId} </td>
+    <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{ReportBay webapp context}/api/schedules</td>
 </tr>
 <tr>
     <td><strong>Content-type</strong></td><td> application/jsob </td>
