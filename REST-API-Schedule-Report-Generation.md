@@ -73,7 +73,7 @@ TODO: implements security
 
 <table>
 <tr>
-    <td><strong>Method</strong></td><td> PUT </td>
+    <td><strong>Method</strong></td><td> GET </td>
 </tr>
 <tr>
     <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{ReportBay webapp context}/api/schedules/{scheduleTaskId} </td>
