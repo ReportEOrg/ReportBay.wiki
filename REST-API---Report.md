@@ -27,7 +27,7 @@ TODO: implements security
 
 <table>
 <tr>
-    <td><strong>Method</strong></td><td> GET </td>
+    <td><strong>Method</strong></td><td> POST </td>
 </tr>
 <tr>
     <td><strong>Syntax</td><td> {http|https}://{host}:{port}/{ReportBay webapp context}/api/reports/preview </td>
