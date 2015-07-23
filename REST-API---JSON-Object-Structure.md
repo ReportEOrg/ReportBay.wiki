@@ -547,7 +547,7 @@ Flatten container to support various type of report connector(a.k.a. template)
 </tr>
 <tr>
     <td>17</td>
-    <td><strong>templateSeries</strong></td>
+    <td><strong>dataSeries</strong></td>
     <td>List of <strong>TemplateSeries</strong> JSON object(s)</td>
     <td>data series list.</td>
 </tr>
